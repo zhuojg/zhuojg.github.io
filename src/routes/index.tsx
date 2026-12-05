@@ -6,6 +6,11 @@ import { ThemeSwitcher } from "@/components/theme-switcher";
 export const Route = createFileRoute("/")({ component: App });
 
 function App() {
+  const publishedPosts = allPosts
+    .filter((post) => post.published)
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  const latestPosts = publishedPosts.slice(0, 3);
+
   return (
     <div className="grow min-h-screen py-16 md:p-16">
       <div className="text-foreground grid grid-cols-8 gap-8 mx-6 md:mx-auto md:max-w-5xl">
@@ -52,7 +57,7 @@ function App() {
           </a>
         </div>
 
-        {allPosts.filter((post) => post.published).length > 0 && (
+        {publishedPosts.length > 0 && (
           <>
             <div className="col-span-8 row-span-2" />
 
@@ -60,26 +65,32 @@ function App() {
           </>
         )}
 
-        {allPosts
-          .filter((post) => post.published)
-          .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
-          .map((post) => (
-            <Fragment key={post.slug}>
-              <div className="flex flex-col gap-2 col-span-8 md:col-span-4 md:col-start-3">
-                <Link
-                  to="/$slug"
-                  params={{ slug: post.slug }}
-                  className="text-foreground no-underline hover:underline underline-offset-4"
-                >
-                  {post.title}
-                </Link>
-                <div className="text-sm opacity-75">{post.summary}</div>
-                <span className="text-xs opacity-50">
-                  {post.publishedAt}
-                </span>
-              </div>
-            </Fragment>
-          ))}
+        {latestPosts.map((post) => (
+          <Fragment key={post.slug}>
+            <div className="flex flex-col gap-2 col-span-8 md:col-span-4 md:col-start-3">
+              <Link
+                to="/$slug"
+                params={{ slug: post.slug }}
+                className="text-foreground no-underline hover:underline underline-offset-4"
+              >
+                {post.title}
+              </Link>
+              <div className="text-sm opacity-75">{post.summary}</div>
+              <span className="text-xs opacity-50">{post.publishedAt}</span>
+            </div>
+          </Fragment>
+        ))}
+
+        {publishedPosts.length > 3 && (
+          <div className="col-span-8 md:col-span-4 md:col-start-3">
+            <Link
+              to="/posts"
+              className="text-sm text-foreground opacity-75 hover:opacity-100 hover:underline underline-offset-4"
+            >
+              All posts →
+            </Link>
+          </div>
+        )}
 
         <div className="col-span-8 row-span-2" />
 
