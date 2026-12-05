@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-NED7X2ZRQ2"></script><title>Posts — Zhuo Jinggang</title><meta name="description" content="All posts by Zhuo Jinggang."/><link rel="modulepreload" href="/assets/main-Cnsl6DYo.js"/><link rel="modulepreload" href="/assets/posts-FXk9SbN3.js"/><link rel="modulepreload" href="/assets/theme-switcher-Cv24YGVQ.js"/><link rel="favicon" href="/favicon.ico"/><link rel="stylesheet" href="/assets/styles-8vxKLOP6.css"/><script>window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NED7X2ZRQ2');</script></head><body class="bg-background text-foreground font-mono"><script>((attribute, storageKey, defaultTheme, forcedTheme, themes, value, enableSystem, enableColorScheme) => {
+  const el = document.documentElement, systemThemes = ["light", "dark"], attributes = Array.isArray(attribute) ? attribute : [attribute], attrValues = value ? Object.values(value) : themes;
+  function applyClassAttr(name) {
+    el.classList.remove(...attrValues);
+    if (name)
+      el.classList.add(name);
+  }
+  function applyDataAttr(attr, name) {
+    if (name)
+      el.setAttribute(attr, name);
+    else
+      el.removeAttribute(attr);
+  }
+  function updateDOM(theme) {
+    const name = value ? value[theme] : theme;
+    for (const attr of attributes)
+      if (attr === "class")
+        applyClassAttr(name);
+      else if (attr.startsWith("data-"))
+        applyDataAttr(attr, name);
+    setColorScheme(theme);
+  }
+  function setColorScheme(theme) {
+    if (!enableColorScheme)
+      return;
+    const fallback = systemThemes.includes(defaultTheme) ? defaultTheme : null, colorScheme = systemThemes.includes(theme) ? theme : fallback;
+    el.style.colorScheme = colorScheme || "";
+  }
+  function resolveSystemTheme() {
+    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+  if (forcedTheme) {
+    const resolvedForcedTheme = forcedTheme === "system" && enableSystem ? resolveSystemTheme() : forcedTheme;
+    updateDOM(resolvedForcedTheme);
+  } else
+    try {
+      const themeName = localStorage.getItem(storageKey) || defaultTheme, theme = enableSystem && themeName === "system" ? resolveSystemTheme() : themeName;
+      updateDOM(theme);
+    } catch {}
+})("class","theme","system",null,["light","dark"],null,true,true)</script><div class="grow"><!--$--><div class="grow min-h-screen py-16 md:p-16"><div class="text-foreground grid grid-cols-8 gap-8 mx-6 md:mx-auto md:max-w-5xl"><a href="/" class="text-foreground underline hover:no-underline underline-offset-4 col-span-6 text-sm md:text-base">← Home</a><button type="button" tabindex="0" class="text-left hover:underline underline-offset-4 cursor-pointer col-span-2 text-sm md:text-base">light</button><div class="col-span-8 row-span-2"></div><h1 class="col-span-8 underline underline-offset-4">Posts</h1><div class="flex flex-col gap-2 col-span-8 md:col-span-4 md:col-start-3"><a href="/mcp-server-entrypoint-for-vertical-agents" class="text-foreground no-underline hover:underline underline-offset-4">MCP Server Might Be a Good Entrypoint for Your Next Vertical Agent</a><div class="text-sm opacity-75">With Tasks, Elicitation, Skills, and sandboxed Apps, MCP is evolving from a stateless tool adapter into a practical product entrypoint for stateful vertical agents.</div><span class="text-xs opacity-50">2026-11-27</span></div><div class="flex flex-col gap-2 col-span-8 md:col-span-4 md:col-start-3"><a href="/beyond-skill-scores" class="text-foreground no-underline hover:underline underline-offset-4">Beyond Skill Scores: Using Agent Trajectories to Improve What Happens Next</a><div class="text-sm opacity-75">Outcome evaluation can identify the better skill version; trajectory analysis can reveal what to improve next.</div><span class="text-xs opacity-50">2026-07-10</span></div><div class="flex flex-col gap-2 col-span-8 md:col-span-4 md:col-start-3"><a href="/generative-harness" class="text-foreground no-underline hover:underline underline-offset-4">Generative Harness: When Agents Start Writing Their Own Execution Structures</a><div class="text-sm opacity-75">Generative harness marks the shift from agents acting inside developer-defined loops to agents generating their own execution structures, making verification of orchestration—not execution itself—the next core bottleneck.</div><span class="text-xs opacity-50">2026-05-30</span></div><div class="flex flex-col gap-2 col-span-8 md:col-span-4 md:col-start-3"><a href="/product-messages-are-not-llm-messages" class="text-foreground no-underline hover:underline underline-offset-4">Product Messages Are Not LLM Messages</a><div class="text-sm opacity-75">Agent products should store what the user experienced separately from what the LLM saw.</div><span class="text-xs opacity-50">2026-05-28</span></div><div class="flex flex-col gap-2 col-span-8 md:col-span-4 md:col-start-3"><a href="/rebuilt-rotation-in-react-konva" class="text-foreground no-underline hover:underline underline-offset-4">Killing the &quot;Lollipop&quot;: Rebuilding Rotation UX in React Konva</a><div class="text-sm opacity-75">Replacing Konva’s default rotation handle with a corner-based, design-tool-style interaction using pure geometry.</div><span class="text-xs opacity-50">2025-12-14</span></div></div></div><script></script><script class="$tsr">(function restoreScroll({
+  storageKey: storageKey2,
+  key,
+  behavior,
+  shouldScrollRestoration,
+  scrollToTopSelectors,
+  location
+}) {
+  let byKey;
+  try {
+    byKey = JSON.parse(sessionStorage.getItem(storageKey2) || "{}");
+  } catch (error) {
+    console.error(error);
+    return;
+  }
+  const resolvedKey = key || window.history.state?.__TSR_key, elementEntries = byKey[resolvedKey];
+  ignoreScroll = !0;
+  scroll: {
+    if (shouldScrollRestoration && elementEntries && Object.keys(elementEntries).length > 0) {
+      for (const elementSelector in elementEntries) {
+        const entry = elementEntries[elementSelector];
+        if (elementSelector === "window")
+          window.scrollTo({
+            top: entry.scrollY,
+            left: entry.scrollX,
+            behavior
+          });
+        else if (elementSelector) {
+          const element = document.querySelector(elementSelector);
+          if (element) {
+            element.scrollLeft = entry.scrollX;
+            element.scrollTop = entry.scrollY;
+          }
+        }
+      }
+      break scroll;
+    }
+    const hash = (location ?? window.location).hash.split("#", 2)[1];
+    if (hash) {
+      const hashScrollIntoViewOptions = window.history.state?.__hashScrollIntoViewOptions ?? !0;
+      if (hashScrollIntoViewOptions) {
+        const el = document.getElementById(hash);
+        if (el)
+          el.scrollIntoView(hashScrollIntoViewOptions);
+      }
+      break scroll;
+    }
+    const scrollOptions = { top: 0, left: 0, behavior };
+    window.scrollTo(scrollOptions);
+    if (scrollToTopSelectors)
+      for (const selector of scrollToTopSelectors) {
+        if (selector === "window")
+          continue;
+        const element = typeof selector === "function" ? selector() : document.querySelector(selector);
+        if (element)
+          element.scrollTo(scrollOptions);
+      }
+  }
+  ignoreScroll = !1;
+})({"storageKey":"tsr-scroll-restoration-v1_3","shouldScrollRestoration":true});typeof $_TSR !== "undefined" && $_TSR.c()</script><!--/$--></div><script class="$tsr" id="$tsr-stream-barrier">(self.$R=self.$R||{})["tsr"]=[];self.$_TSR={c(){self.$_TSR_DEFER||(document.querySelectorAll(".\\$tsr").forEach(e=>{e.remove()}),this.hydrated&&this.streamEnd&&(delete self.$_TSR,delete self.$R.tsr))},cleanup(){document.querySelectorAll(".\\$tsr").forEach(e=>{e.remove()}),this.hydrated&&this.streamEnd&&(delete self.$_TSR,delete self.$_TSR_DEFER,delete self.$R.tsr)},p(e){this.initialized?e():this.buffer.push(e)},buffer:[]};
+;$_TSR.router=($R=>$R[0]={manifest:$R[1]={routes:$R[2]={__root__:$R[3]={preloads:$R[4]=["/assets/main-Cnsl6DYo.js"],assets:$R[5]=[$R[6]={tag:"script",attrs:$R[7]={type:"module",async:!0},children:"import('/assets/main-Cnsl6DYo.js')"}]},"/posts":$R[8]={preloads:$R[9]=["/assets/posts-FXk9SbN3.js","/assets/theme-switcher-Cv24YGVQ.js"]}}},matches:$R[10]=[$R[11]={i:"__root__/",u:1796443277960,s:"success",ssr:!0},$R[12]={i:"/posts/posts",u:1796443277965,s:"success",ssr:!0}],lastMatchId:"/posts/posts"})($R["tsr"]);$_TSR.streamEnd=true;$_TSR.c()</script><script type="module" async="">import('/assets/main-Cnsl6DYo.js')</script></body></html>
