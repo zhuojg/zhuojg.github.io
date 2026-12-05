@@ -87,6 +87,13 @@ function App() {
 
         {[
           {
+            name: "Exploratory Decoding",
+            link: "https://kaihuatang.github.io/ExploratoryDecoding/",
+            date: "Dec, 2026",
+            introduction:
+              "Contributed to an AAAI 2027 paper on diverse open-ended LLM generation",
+          },
+          {
             name: "Suprematics.AI",
             link: "https://suprematics.ai",
             date: "Oct, 2025",
