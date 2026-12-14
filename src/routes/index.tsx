@@ -30,30 +30,34 @@ function App() {
           alt="avatar"
         />
 
-        <div className="flex flex-col gap-2 col-span-2 md:col-span-1 text-sm">
+        <div className="col-span-8 md:col-span-4 grid grid-cols-[auto_1fr] gap-x-8 gap-y-2 content-start text-sm">
           <span>Email:</span>
-          <span>GitHub:</span>
-          <span>Work:</span>
-        </div>
-
-        <div className="flex flex-col gap-2 col-span-6 md:col-span-3 text-sm">
           <a
             className="hover:underline underline-offset-4"
             href="mailto: jg.zhuo@outlook.com"
           >
             jg.zhuo@outlook.com
           </a>
+          <span>GitHub:</span>
           <a
             className="hover:underline underline-offset-4"
             href="https://github.com/zhuojg"
           >
             zhuojg
           </a>
+          <span>Work:</span>
           <a
             className="hover:underline underline-offset-4"
             href="https://www.tezign.com/"
           >
             Tezign
+          </a>
+          <span>How I code:</span>
+          <a
+            className="hover:underline underline-offset-4"
+            href="https://github.com/zhuojg/zstack"
+          >
+            zstack
           </a>
         </div>
 
